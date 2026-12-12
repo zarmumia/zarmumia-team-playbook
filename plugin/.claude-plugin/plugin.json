@@ -1,0 +1,26 @@
+{
+  "name": "zarmumia-team-playbook",
+  "version": "1.0.0",
+  "description": "For small business owners with a team: turn how your business really works into a written playbook. Claude interviews you, your team answers a short form each, and you get who owns what, step-by-step procedures, what to do when things go wrong, goals and measures, and a first-week page for new hires, in your own Google Docs and Sheets.",
+  "author": {
+    "name": "Zarmumia",
+    "email": "info@zarmumia.co.il"
+  },
+  "homepage": "https://zarmumia.co.il/en/",
+  "repository": "https://github.com/zarmumia/zarmumia-team-playbook",
+  "keywords": [
+    "playbook",
+    "procedures",
+    "team",
+    "small business",
+    "onboarding",
+    "owner"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "displayName": "Team Playbook by Zarmumia",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/zarmumia/zarmumia-team-playbook/blob/main/plugin/README.md",
+  "supportUrl": "https://zarmumia.co.il/en/",
+  "privacyPolicyUrl": "https://github.com/zarmumia/zarmumia-team-playbook/blob/main/plugin/README.md#privacy",
+  "termsOfServiceUrl": "https://github.com/zarmumia/zarmumia-team-playbook/blob/main/plugin/LICENSE"
+}
